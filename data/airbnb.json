@@ -9,9 +9,9 @@
       "tipo": "reserva"
     },
     {
-      "uid": "7f662ec65913-5f535dda81b1c5d00e384fc73c76a75f@airbnb.com",
+      "uid": "7f662ec65913-7aa86fb75bec8ea55d1b848d1c95fd5b@airbnb.com",
       "unidadId": "sotillo2",
-      "entrada": "2026-12-05",
+      "entrada": "2026-12-06",
       "salida": "2026-12-08",
       "tipo": "bloqueo"
     },
@@ -58,10 +58,10 @@
       "tipo": "reserva"
     },
     {
-      "uid": "7f662ec65913-afda4dc3ca04c68cbab521eab0b2749d@airbnb.com",
+      "uid": "7f662ec65913-b5090f72c53ff20a04cd0a53455e7138@airbnb.com",
       "unidadId": "sotillo2",
-      "entrada": "2027-12-07",
-      "salida": "2027-12-08",
+      "entrada": "2027-12-08",
+      "salida": "2027-12-09",
       "tipo": "bloqueo"
     }
   ]
