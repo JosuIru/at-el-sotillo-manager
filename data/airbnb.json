@@ -44,10 +44,10 @@
       "tipo": "reserva"
     },
     {
-      "uid": "7f662ec65913-db92531e07b9be1fe67965282e222940@airbnb.com",
+      "uid": "7f662ec65913-4a2f6dfcd7c335a7a4834d28d0aefd8f@airbnb.com",
       "unidadId": "sotillo2",
-      "entrada": "2027-12-15",
-      "salida": "2027-12-16",
+      "entrada": "2027-12-16",
+      "salida": "2027-12-17",
       "tipo": "bloqueo"
     }
   ]
