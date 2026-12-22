@@ -30,6 +30,13 @@
       "tipo": "reserva"
     },
     {
+      "uid": "1418fb94e984-ba9cb12a8eb58968ae33f11a91542709@airbnb.com",
+      "unidadId": "apto1",
+      "entrada": "2027-02-03",
+      "salida": "2027-02-04",
+      "tipo": "reserva"
+    },
+    {
       "uid": "1418fb94e984-bc8c59ece51fc7f0a146d71ae1b39d26@airbnb.com",
       "unidadId": "apto1",
       "entrada": "2027-02-26",
