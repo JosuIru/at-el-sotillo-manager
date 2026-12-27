@@ -49,6 +49,13 @@
       "entrada": "2027-03-25",
       "salida": "2027-03-29",
       "tipo": "bloqueo"
+    },
+    {
+      "uid": "7f662ec65913-24419fb1fd7d5fe13f8b3fe4d0df32d5@airbnb.com",
+      "unidadId": "sotillo2",
+      "entrada": "2027-12-27",
+      "salida": "2027-12-28",
+      "tipo": "bloqueo"
     }
   ]
 }
