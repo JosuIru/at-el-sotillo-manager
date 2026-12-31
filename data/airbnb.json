@@ -2,9 +2,9 @@
   "fuente": "airbnb-ical",
   "reservas": [
     {
-      "uid": "7f662ec65913-949581c6a7eb23bf7439c52588dc57b4@airbnb.com",
+      "uid": "7f662ec65913-e650e36ee7d7d036d5240e5a1ec835a8@airbnb.com",
       "unidadId": "apto1",
-      "entrada": "2026-12-28",
+      "entrada": "2026-12-29",
       "salida": "2027-01-03",
       "tipo": "bloqueo"
     },
@@ -41,6 +41,13 @@
       "unidadId": "sotillo2",
       "entrada": "2027-03-25",
       "salida": "2027-03-29",
+      "tipo": "bloqueo"
+    },
+    {
+      "uid": "7f662ec65913-f6e7fbb5d03c4be79c7c3e4e107c0f83@airbnb.com",
+      "unidadId": "sotillo2",
+      "entrada": "2027-12-31",
+      "salida": "2028-01-01",
       "tipo": "bloqueo"
     }
   ]
